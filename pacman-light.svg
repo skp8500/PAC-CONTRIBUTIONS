@@ -9,7 +9,7 @@
   .pf2{animation-name:pf-closed}
 </style>
 <rect width="800" height="146" fill="#f6f8fa" rx="6"/>
-<text x="38" y="18" font-size="9" fill="#57606a" font-family="monospace">Dec</text><text x="108" y="18" font-size="9" fill="#57606a" font-family="monospace">Jan</text><text x="164" y="18" font-size="9" fill="#57606a" font-family="monospace">Feb</text><text x="220" y="18" font-size="9" fill="#57606a" font-family="monospace">Mar</text><text x="290" y="18" font-size="9" fill="#57606a" font-family="monospace">Apr</text><text x="346" y="18" font-size="9" fill="#57606a" font-family="monospace">May</text><text x="416" y="18" font-size="9" fill="#57606a" font-family="monospace">Jun</text><text x="472" y="18" font-size="9" fill="#57606a" font-family="monospace">Jul</text><text x="528" y="18" font-size="9" fill="#57606a" font-family="monospace">Aug</text><text x="598" y="18" font-size="9" fill="#57606a" font-family="monospace">Sep</text><text x="654" y="18" font-size="9" fill="#57606a" font-family="monospace">Oct</text><text x="710" y="18" font-size="9" fill="#57606a" font-family="monospace">Nov</text>
+<text x="38" y="18" font-size="9" fill="#57606a" font-family="monospace">Dec</text><text x="94" y="18" font-size="9" fill="#57606a" font-family="monospace">Jan</text><text x="150" y="18" font-size="9" fill="#57606a" font-family="monospace">Feb</text><text x="206" y="18" font-size="9" fill="#57606a" font-family="monospace">Mar</text><text x="276" y="18" font-size="9" fill="#57606a" font-family="monospace">Apr</text><text x="332" y="18" font-size="9" fill="#57606a" font-family="monospace">May</text><text x="402" y="18" font-size="9" fill="#57606a" font-family="monospace">Jun</text><text x="458" y="18" font-size="9" fill="#57606a" font-family="monospace">Jul</text><text x="514" y="18" font-size="9" fill="#57606a" font-family="monospace">Aug</text><text x="584" y="18" font-size="9" fill="#57606a" font-family="monospace">Sep</text><text x="640" y="18" font-size="9" fill="#57606a" font-family="monospace">Oct</text><text x="696" y="18" font-size="9" fill="#57606a" font-family="monospace">Nov</text><text x="766" y="18" font-size="9" fill="#57606a" font-family="monospace">Dec</text>
 <text x="2" y="57" font-size="8" fill="#57606a" font-family="monospace">Mon</text><text x="2" y="85" font-size="8" fill="#57606a" font-family="monospace">Wed</text><text x="2" y="113" font-size="8" fill="#57606a" font-family="monospace">Fri</text>
 <rect x="38" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="38" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -28,109 +28,109 @@
 <rect x="66" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="66" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="66" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="66" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="66" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="66" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="66" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="80" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="80" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="80" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="80" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="66" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M80.20,86.50 L80.20,79.22 Q80.20,73.50 86.00,73.50 Q91.80,73.50 91.80,79.22 L91.80,86.50 L90.16,83.38 L87.82,86.50 L86.00,83.38 L84.18,86.50 L81.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="83.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="88.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="84.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="89.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05163;0.05363;1" values="1;1;0;0"/>
+  <path d="M66.20,86.50 L66.20,79.22 Q66.20,73.50 72.00,73.50 Q77.80,73.50 77.80,79.22 L77.80,86.50 L76.16,83.38 L73.82,86.50 L72.00,83.38 L70.18,86.50 L67.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="69.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="74.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="70.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="75.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.04536;0.04736;1" values="1;1;0;0"/>
 </g>
+<rect x="66" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M66.20,100.50 L66.20,93.22 Q66.20,87.50 72.00,87.50 Q77.80,87.50 77.80,93.22 L77.80,100.50 L76.16,97.38 L73.82,100.50 L72.00,97.38 L70.18,100.50 L67.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="69.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="74.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="70.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="75.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05198;0.05398;1" values="1;1;0;0"/>
+</g>
+<rect x="66" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M66.20,114.50 L66.20,107.22 Q66.20,101.50 72.00,101.50 Q77.80,101.50 77.80,107.22 L77.80,114.50 L76.16,111.38 L73.82,114.50 L72.00,111.38 L70.18,114.50 L67.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="69.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="74.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="70.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="75.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05860;0.06060;1" values="1;1;0;0"/>
+</g>
+<rect x="66" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M66.20,128.50 L66.20,121.22 Q66.20,115.50 72.00,115.50 Q77.80,115.50 77.80,121.22 L77.80,128.50 L76.16,125.38 L73.82,128.50 L72.00,125.38 L70.18,128.50 L67.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="69.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="74.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="70.44" cy="120.96" r="0.6" fill="#111"/>
+  <circle cx="75.12" cy="120.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06523;0.06723;1" values="1;1;0;0"/>
+</g>
+<rect x="80" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M80.20,44.50 L80.20,37.22 Q80.20,31.50 86.00,31.50 Q91.80,31.50 91.80,37.22 L91.80,44.50 L90.16,41.38 L87.82,44.50 L86.00,41.38 L84.18,44.50 L81.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="83.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="88.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="84.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="89.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.01887;0.02087;1" values="1;1;0;0"/>
+</g>
+<rect x="80" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="80" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M80.20,72.50 L80.20,65.22 Q80.20,59.50 86.00,59.50 Q91.80,59.50 91.80,65.22 L91.80,72.50 L90.16,69.38 L87.82,72.50 L86.00,69.38 L84.18,72.50 L81.84,69.38 Z" fill="#FFB852" opacity="0.92"/>
+  <ellipse cx="83.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="88.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="84.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="89.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.03211;0.03411;1" values="1;1;0;0"/>
+</g>
+<rect x="80" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="80" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M80.20,100.50 L80.20,93.22 Q80.20,87.50 86.00,87.50 Q91.80,87.50 91.80,93.22 L91.80,100.50 L90.16,97.38 L87.82,100.50 L86.00,97.38 L84.18,100.50 L81.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M80.20,100.50 L80.20,93.22 Q80.20,87.50 86.00,87.50 Q91.80,87.50 91.80,93.22 L91.80,100.50 L90.16,97.38 L87.82,100.50 L86.00,97.38 L84.18,100.50 L81.84,97.38 Z" fill="#6edff6" opacity="0.92"/>
   <ellipse cx="83.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="88.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="84.44" cy="92.96" r="0.6" fill="#111"/>
   <circle cx="89.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.05821;0.06021;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.08509;0.08709;1" values="1;1;0;0"/>
 </g>
 <rect x="80" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M80.20,114.50 L80.20,107.22 Q80.20,101.50 86.00,101.50 Q91.80,101.50 91.80,107.22 L91.80,114.50 L90.16,111.38 L87.82,114.50 L86.00,111.38 L84.18,114.50 L81.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M80.20,114.50 L80.20,107.22 Q80.20,101.50 86.00,101.50 Q91.80,101.50 91.80,107.22 L91.80,114.50 L90.16,111.38 L87.82,114.50 L86.00,111.38 L84.18,114.50 L81.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
   <ellipse cx="83.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="88.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="84.44" cy="106.96" r="0.6" fill="#111"/>
   <circle cx="89.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.06479;0.06679;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07847;0.08047;1" values="1;1;0;0"/>
 </g>
-<rect x="80" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M80.20,128.50 L80.20,121.22 Q80.20,115.50 86.00,115.50 Q91.80,115.50 91.80,121.22 L91.80,128.50 L90.16,125.38 L87.82,128.50 L86.00,125.38 L84.18,128.50 L81.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="83.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="88.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="84.44" cy="120.96" r="0.6" fill="#111"/>
-  <circle cx="89.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.07137;0.07337;1" values="1;1;0;0"/>
-</g>
-<rect x="94" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M94.20,44.50 L94.20,37.22 Q94.20,31.50 100.00,31.50 Q105.80,31.50 105.80,37.22 L105.80,44.50 L104.16,41.38 L101.82,44.50 L100.00,41.38 L98.18,44.50 L95.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="97.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="102.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="98.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="103.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.02532;0.02732;1" values="1;1;0;0"/>
-</g>
+<rect x="80" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="94" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="94" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="94" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M94.20,72.50 L94.20,65.22 Q94.20,59.50 100.00,59.50 Q105.80,59.50 105.80,65.22 L105.80,72.50 L104.16,69.38 L101.82,72.50 L100.00,69.38 L98.18,72.50 L95.84,69.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="97.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="102.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="98.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="103.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.03847;0.04047;1" values="1;1;0;0"/>
-</g>
+<rect x="94" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="94" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="94" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M94.20,100.50 L94.20,93.22 Q94.20,87.50 100.00,87.50 Q105.80,87.50 105.80,93.22 L105.80,100.50 L104.16,97.38 L101.82,100.50 L100.00,97.38 L98.18,100.50 L95.84,97.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="97.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="102.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="98.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="103.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.09111;0.09311;1" values="1;1;0;0"/>
-</g>
-<rect x="94" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M94.20,114.50 L94.20,107.22 Q94.20,101.50 100.00,101.50 Q105.80,101.50 105.80,107.22 L105.80,114.50 L104.16,111.38 L101.82,114.50 L100.00,111.38 L98.18,114.50 L95.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="97.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="102.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="98.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="103.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.08453;0.08653;1" values="1;1;0;0"/>
-</g>
+<rect x="94" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="94" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="94" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="108" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="108" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="108" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="108" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="108" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="108" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="108" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M108.20,114.50 L108.20,107.22 Q108.20,101.50 114.00,101.50 Q119.80,101.50 119.80,107.22 L119.80,114.50 L118.16,111.38 L115.82,114.50 L114.00,111.38 L112.18,114.50 L109.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="111.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="116.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="112.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="117.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.10496;0.10696;1" values="1;1;0;0"/>
+</g>
 <rect x="108" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="122" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M122.20,114.50 L122.20,107.22 Q122.20,101.50 128.00,101.50 Q133.80,101.50 133.80,107.22 L133.80,114.50 L132.16,111.38 L129.82,114.50 L128.00,111.38 L126.18,114.50 L123.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="125.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="130.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="126.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="131.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.11084;0.11284;1" values="1;1;0;0"/>
-</g>
+<rect x="122" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="122" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="136" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="136" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -141,13 +141,45 @@
 <rect x="136" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="150" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="150" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="150" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="150" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M150.20,72.50 L150.20,65.22 Q150.20,59.50 156.00,59.50 Q161.80,59.50 161.80,65.22 L161.80,72.50 L160.16,69.38 L157.82,72.50 L156.00,69.38 L154.18,72.50 L151.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="153.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="158.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="154.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="159.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.17119;0.17319;1" values="1;1;0;0"/>
+</g>
 <rect x="150" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="150" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="150" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="150" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="164" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="164" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="150" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M150.20,128.50 L150.20,121.22 Q150.20,115.50 156.00,115.50 Q161.80,115.50 161.80,121.22 L161.80,128.50 L160.16,125.38 L157.82,128.50 L156.00,125.38 L154.18,128.50 L151.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="153.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="158.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="154.44" cy="120.96" r="0.6" fill="#111"/>
+  <circle cx="159.12" cy="120.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.13145;0.13345;1" values="1;1;0;0"/>
+</g>
+<rect x="164" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M164.20,44.50 L164.20,37.22 Q164.20,31.50 170.00,31.50 Q175.80,31.50 175.80,37.22 L175.80,44.50 L174.16,41.38 L171.82,44.50 L170.00,41.38 L168.18,44.50 L165.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="167.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="172.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="168.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="173.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.19105;0.19305;1" values="1;1;0;0"/>
+</g>
+<rect x="164" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M164.20,58.50 L164.20,51.22 Q164.20,45.50 170.00,45.50 Q175.80,45.50 175.80,51.22 L175.80,58.50 L174.16,55.38 L171.82,58.50 L170.00,55.38 L168.18,58.50 L165.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="167.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="172.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="168.44" cy="50.96" r="0.6" fill="#111"/>
+  <circle cx="173.12" cy="50.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.18443;0.18643;1" values="1;1;0;0"/>
+</g>
 <rect x="164" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
   <path d="M164.20,72.50 L164.20,65.22 Q164.20,59.50 170.00,59.50 Q175.80,59.50 175.80,65.22 L175.80,72.50 L174.16,69.38 L171.82,72.50 L170.00,69.38 L168.18,72.50 L165.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
@@ -155,97 +187,65 @@
   <ellipse cx="172.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="168.44" cy="64.96" r="0.6" fill="#111"/>
   <circle cx="173.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.17663;0.17863;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.16456;0.16656;1" values="1;1;0;0"/>
 </g>
 <rect x="164" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="164" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="164" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="164" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="164" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M164.20,128.50 L164.20,121.22 Q164.20,115.50 170.00,115.50 Q175.80,115.50 175.80,121.22 L175.80,128.50 L174.16,125.38 L171.82,128.50 L170.00,125.38 L168.18,128.50 L165.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="167.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="172.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="168.44" cy="120.96" r="0.6" fill="#111"/>
-  <circle cx="173.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.13716;0.13916;1" values="1;1;0;0"/>
+  <path d="M164.20,100.50 L164.20,93.22 Q164.20,87.50 170.00,87.50 Q175.80,87.50 175.80,93.22 L175.80,100.50 L174.16,97.38 L171.82,100.50 L170.00,97.38 L168.18,100.50 L165.84,97.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="167.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="172.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="168.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="173.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.15132;0.15332;1" values="1;1;0;0"/>
 </g>
-<rect x="178" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="164" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M178.20,44.50 L178.20,37.22 Q178.20,31.50 184.00,31.50 Q189.80,31.50 189.80,37.22 L189.80,44.50 L188.16,41.38 L185.82,44.50 L184.00,41.38 L182.18,44.50 L179.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="181.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="186.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="182.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="187.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.19637;0.19837;1" values="1;1;0;0"/>
+  <path d="M164.20,114.50 L164.20,107.22 Q164.20,101.50 170.00,101.50 Q175.80,101.50 175.80,107.22 L175.80,114.50 L174.16,111.38 L171.82,114.50 L170.00,111.38 L168.18,114.50 L165.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="167.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="172.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="168.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="173.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.14470;0.14670;1" values="1;1;0;0"/>
 </g>
-<rect x="178" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M178.20,58.50 L178.20,51.22 Q178.20,45.50 184.00,45.50 Q189.80,45.50 189.80,51.22 L189.80,58.50 L188.16,55.38 L185.82,58.50 L184.00,55.38 L182.18,58.50 L179.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="181.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="186.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="182.44" cy="50.96" r="0.6" fill="#111"/>
-  <circle cx="187.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.18979;0.19179;1" values="1;1;0;0"/>
-</g>
-<rect x="178" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M178.20,72.50 L178.20,65.22 Q178.20,59.50 184.00,59.50 Q189.80,59.50 189.80,65.22 L189.80,72.50 L188.16,69.38 L185.82,72.50 L184.00,69.38 L182.18,72.50 L179.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="181.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="186.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="182.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="187.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.17005;0.17205;1" values="1;1;0;0"/>
-</g>
+<rect x="164" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="178" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="178" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="178" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="178" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="178" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M178.20,100.50 L178.20,93.22 Q178.20,87.50 184.00,87.50 Q189.80,87.50 189.80,93.22 L189.80,100.50 L188.16,97.38 L185.82,100.50 L184.00,97.38 L182.18,100.50 L179.84,97.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="181.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="186.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="182.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="187.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.15689;0.15889;1" values="1;1;0;0"/>
-</g>
-<rect x="178" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M178.20,114.50 L178.20,107.22 Q178.20,101.50 184.00,101.50 Q189.80,101.50 189.80,107.22 L189.80,114.50 L188.16,111.38 L185.82,114.50 L184.00,111.38 L182.18,114.50 L179.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="181.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="186.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="182.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="187.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.15032;0.15232;1" values="1;1;0;0"/>
-</g>
+<rect x="178" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="178" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="178" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="192" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="192" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="192" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="192" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="192" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="192" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="192" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="192" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M192.20,114.50 L192.20,107.22 Q192.20,101.50 198.00,101.50 Q203.80,101.50 203.80,107.22 L203.80,114.50 L202.16,111.38 L199.82,114.50 L198.00,111.38 L196.18,114.50 L193.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="195.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="200.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="196.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="201.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.23741;0.23941;1" values="1;1;0;0"/>
+</g>
+<rect x="192" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M192.20,128.50 L192.20,121.22 Q192.20,115.50 198.00,115.50 Q203.80,115.50 203.80,121.22 L203.80,128.50 L202.16,125.38 L199.82,128.50 L198.00,125.38 L196.18,128.50 L193.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="195.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="200.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="196.44" cy="120.96" r="0.6" fill="#111"/>
+  <circle cx="201.12" cy="120.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.24403;0.24603;1" values="1;1;0;0"/>
+</g>
 <rect x="206" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="206" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="206" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="206" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="206" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="206" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M206.20,114.50 L206.20,107.22 Q206.20,101.50 212.00,101.50 Q217.80,101.50 217.80,107.22 L217.80,114.50 L216.16,111.38 L213.82,114.50 L212.00,111.38 L210.18,114.50 L207.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="209.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="214.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="210.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="215.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.24242;0.24442;1" values="1;1;0;0"/>
-</g>
-<rect x="206" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M206.20,128.50 L206.20,121.22 Q206.20,115.50 212.00,115.50 Q217.80,115.50 217.80,121.22 L217.80,128.50 L216.16,125.38 L213.82,128.50 L212.00,125.38 L210.18,128.50 L207.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="209.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="214.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="210.44" cy="120.96" r="0.6" fill="#111"/>
-  <circle cx="215.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.24900;0.25100;1" values="1;1;0;0"/>
-</g>
+<rect x="206" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="206" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="220" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="220" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="220" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -270,41 +270,73 @@
 <rect x="262" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="262" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="262" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="262" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="262" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M262.20,86.50 L262.20,79.22 Q262.20,73.50 268.00,73.50 Q273.80,73.50 273.80,79.22 L273.80,86.50 L272.16,83.38 L269.82,86.50 L268.00,83.38 L266.18,86.50 L263.84,83.38 Z" fill="#FFB852" opacity="0.92"/>
+  <ellipse cx="265.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="270.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="266.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="271.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.99850;0.99950;1" values="1;1;0;0"/>
+</g>
 <rect x="262" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="262" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="262" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="276" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="276" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="276" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="276" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="262" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M276.20,86.50 L276.20,79.22 Q276.20,73.50 282.00,73.50 Q287.80,73.50 287.80,79.22 L287.80,86.50 L286.16,83.38 L283.82,86.50 L282.00,83.38 L280.18,86.50 L277.84,83.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="279.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="284.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="280.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="285.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.99850;0.99950;1" values="1;1;0;0"/>
+  <path d="M262.20,128.50 L262.20,121.22 Q262.20,115.50 268.00,115.50 Q273.80,115.50 273.80,121.22 L273.80,128.50 L272.16,125.38 L269.82,128.50 L268.00,125.38 L266.18,128.50 L263.84,125.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="265.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="270.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="266.44" cy="120.96" r="0.6" fill="#111"/>
+  <circle cx="271.12" cy="120.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.27715;0.27915;1" values="1;1;0;0"/>
 </g>
+<rect x="276" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M276.20,44.50 L276.20,37.22 Q276.20,31.50 282.00,31.50 Q287.80,31.50 287.80,37.22 L287.80,44.50 L286.16,41.38 L283.82,44.50 L282.00,41.38 L280.18,44.50 L277.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="279.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="284.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="280.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="285.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.33675;0.33875;1" values="1;1;0;0"/>
+</g>
+<rect x="276" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M276.20,58.50 L276.20,51.22 Q276.20,45.50 282.00,45.50 Q287.80,45.50 287.80,51.22 L287.80,58.50 L286.16,55.38 L283.82,58.50 L282.00,55.38 L280.18,58.50 L277.84,55.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="279.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="284.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="280.44" cy="50.96" r="0.6" fill="#111"/>
+  <circle cx="285.12" cy="50.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.33013;0.33213;1" values="1;1;0;0"/>
+</g>
+<rect x="276" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M276.20,72.50 L276.20,65.22 Q276.20,59.50 282.00,59.50 Q287.80,59.50 287.80,65.22 L287.80,72.50 L286.16,69.38 L283.82,72.50 L282.00,69.38 L280.18,72.50 L277.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="279.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="284.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="280.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="285.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.32350;0.32550;1" values="1;1;0;0"/>
+</g>
+<rect x="276" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="276" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="276" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="276" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M276.20,128.50 L276.20,121.22 Q276.20,115.50 282.00,115.50 Q287.80,115.50 287.80,121.22 L287.80,128.50 L286.16,125.38 L283.82,128.50 L282.00,125.38 L280.18,128.50 L277.84,125.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M276.20,128.50 L276.20,121.22 Q276.20,115.50 282.00,115.50 Q287.80,115.50 287.80,121.22 L287.80,128.50 L286.16,125.38 L283.82,128.50 L282.00,125.38 L280.18,128.50 L277.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="279.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="284.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="280.44" cy="120.96" r="0.6" fill="#111"/>
   <circle cx="285.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.28189;0.28389;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.28377;0.28577;1" values="1;1;0;0"/>
 </g>
 <rect x="290" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M290.20,44.50 L290.20,37.22 Q290.20,31.50 296.00,31.50 Q301.80,31.50 301.80,37.22 L301.80,44.50 L300.16,41.38 L297.82,44.50 L296.00,41.38 L294.18,44.50 L291.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M290.20,44.50 L290.20,37.22 Q290.20,31.50 296.00,31.50 Q301.80,31.50 301.80,37.22 L301.80,44.50 L300.16,41.38 L297.82,44.50 L296.00,41.38 L294.18,44.50 L291.84,41.38 Z" fill="#FFB852" opacity="0.92"/>
   <ellipse cx="293.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="298.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="294.44" cy="36.96" r="0.6" fill="#111"/>
   <circle cx="299.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.34111;0.34311;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.34337;0.34537;1" values="1;1;0;0"/>
 </g>
 <rect x="290" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
@@ -313,38 +345,54 @@
   <ellipse cx="298.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="294.44" cy="50.96" r="0.6" fill="#111"/>
   <circle cx="299.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.33453;0.33653;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.34999;0.35199;1" values="1;1;0;0"/>
 </g>
 <rect x="290" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M290.20,72.50 L290.20,65.22 Q290.20,59.50 296.00,59.50 Q301.80,59.50 301.80,65.22 L301.80,72.50 L300.16,69.38 L297.82,72.50 L296.00,69.38 L294.18,72.50 L291.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M290.20,72.50 L290.20,65.22 Q290.20,59.50 296.00,59.50 Q301.80,59.50 301.80,65.22 L301.80,72.50 L300.16,69.38 L297.82,72.50 L296.00,69.38 L294.18,72.50 L291.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="293.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="298.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="294.44" cy="64.96" r="0.6" fill="#111"/>
   <circle cx="299.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.32795;0.32995;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.31688;0.31888;1" values="1;1;0;0"/>
 </g>
-<rect x="290" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="290" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="290" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="290" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M290.20,86.50 L290.20,79.22 Q290.20,73.50 296.00,73.50 Q301.80,73.50 301.80,79.22 L301.80,86.50 L300.16,83.38 L297.82,86.50 L296.00,83.38 L294.18,86.50 L291.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="293.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="298.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="294.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="299.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.31026;0.31226;1" values="1;1;0;0"/>
+</g>
+<rect x="290" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M290.20,100.50 L290.20,93.22 Q290.20,87.50 296.00,87.50 Q301.80,87.50 301.80,93.22 L301.80,100.50 L300.16,97.38 L297.82,100.50 L296.00,97.38 L294.18,100.50 L291.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="293.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="298.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="294.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="299.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.30364;0.30564;1" values="1;1;0;0"/>
+</g>
+<rect x="290" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M290.20,114.50 L290.20,107.22 Q290.20,101.50 296.00,101.50 Q301.80,101.50 301.80,107.22 L301.80,114.50 L300.16,111.38 L297.82,114.50 L296.00,111.38 L294.18,114.50 L291.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="293.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="298.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="294.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="299.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.29701;0.29901;1" values="1;1;0;0"/>
+</g>
 <rect x="290" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M290.20,128.50 L290.20,121.22 Q290.20,115.50 296.00,115.50 Q301.80,115.50 301.80,121.22 L301.80,128.50 L300.16,125.38 L297.82,128.50 L296.00,125.38 L294.18,128.50 L291.84,125.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M290.20,128.50 L290.20,121.22 Q290.20,115.50 296.00,115.50 Q301.80,115.50 301.80,121.22 L301.80,128.50 L300.16,125.38 L297.82,128.50 L296.00,125.38 L294.18,128.50 L291.84,125.38 Z" fill="#FFB852" opacity="0.92"/>
   <ellipse cx="293.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="298.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="294.44" cy="120.96" r="0.6" fill="#111"/>
   <circle cx="299.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.28847;0.29047;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.29039;0.29239;1" values="1;1;0;0"/>
 </g>
-<rect x="304" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M304.20,44.50 L304.20,37.22 Q304.20,31.50 310.00,31.50 Q315.80,31.50 315.80,37.22 L315.80,44.50 L314.16,41.38 L311.82,44.50 L310.00,41.38 L308.18,44.50 L305.84,41.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="307.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="312.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="308.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="313.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.34768;0.34968;1" values="1;1;0;0"/>
-</g>
+<rect x="304" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="304" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
   <path d="M304.20,58.50 L304.20,51.22 Q304.20,45.50 310.00,45.50 Q315.80,45.50 315.80,51.22 L315.80,58.50 L314.16,55.38 L311.82,58.50 L310.00,55.38 L308.18,58.50 L305.84,55.38 Z" fill="#FFB8FF" opacity="0.92"/>
@@ -352,207 +400,199 @@
   <ellipse cx="312.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="308.44" cy="50.96" r="0.6" fill="#111"/>
   <circle cx="313.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.35426;0.35626;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.35662;0.35862;1" values="1;1;0;0"/>
 </g>
-<rect x="304" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M304.20,72.50 L304.20,65.22 Q304.20,59.50 310.00,59.50 Q315.80,59.50 315.80,65.22 L315.80,72.50 L314.16,69.38 L311.82,72.50 L310.00,69.38 L308.18,72.50 L305.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="307.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="312.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="308.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="313.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.32137;0.32337;1" values="1;1;0;0"/>
-</g>
-<rect x="304" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M304.20,86.50 L304.20,79.22 Q304.20,73.50 310.00,73.50 Q315.80,73.50 315.80,79.22 L315.80,86.50 L314.16,83.38 L311.82,86.50 L310.00,83.38 L308.18,86.50 L305.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="307.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="312.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="308.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="313.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.31479;0.31679;1" values="1;1;0;0"/>
-</g>
-<rect x="304" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M304.20,100.50 L304.20,93.22 Q304.20,87.50 310.00,87.50 Q315.80,87.50 315.80,93.22 L315.80,100.50 L314.16,97.38 L311.82,100.50 L310.00,97.38 L308.18,100.50 L305.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="307.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="312.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="308.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="313.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.30821;0.31021;1" values="1;1;0;0"/>
-</g>
+<rect x="304" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="304" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="304" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="304" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M304.20,114.50 L304.20,107.22 Q304.20,101.50 310.00,101.50 Q315.80,101.50 315.80,107.22 L315.80,114.50 L314.16,111.38 L311.82,114.50 L310.00,111.38 L308.18,114.50 L305.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M304.20,114.50 L304.20,107.22 Q304.20,101.50 310.00,101.50 Q315.80,101.50 315.80,107.22 L315.80,114.50 L314.16,111.38 L311.82,114.50 L310.00,111.38 L308.18,114.50 L305.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="307.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="312.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="308.44" cy="106.96" r="0.6" fill="#111"/>
   <circle cx="313.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.30163;0.30363;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.42284;0.42484;1" values="1;1;0;0"/>
 </g>
-<rect x="304" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="304" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="318" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M304.20,128.50 L304.20,121.22 Q304.20,115.50 310.00,115.50 Q315.80,115.50 315.80,121.22 L315.80,128.50 L314.16,125.38 L311.82,128.50 L310.00,125.38 L308.18,128.50 L305.84,125.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="307.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="312.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="308.44" cy="120.96" r="0.6" fill="#111"/>
-  <circle cx="313.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.29505;0.29705;1" values="1;1;0;0"/>
+  <path d="M318.20,44.50 L318.20,37.22 Q318.20,31.50 324.00,31.50 Q329.80,31.50 329.80,37.22 L329.80,44.50 L328.16,41.38 L325.82,44.50 L324.00,41.38 L322.18,44.50 L319.84,41.38 Z" fill="#FFB852" opacity="0.92"/>
+  <ellipse cx="321.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="326.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="322.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="327.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.36986;0.37186;1" values="1;1;0;0"/>
 </g>
-<rect x="318" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="318" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M318.20,58.50 L318.20,51.22 Q318.20,45.50 324.00,45.50 Q329.80,45.50 329.80,51.22 L329.80,58.50 L328.16,55.38 L325.82,58.50 L324.00,55.38 L322.18,58.50 L319.84,55.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M318.20,58.50 L318.20,51.22 Q318.20,45.50 324.00,45.50 Q329.80,45.50 329.80,51.22 L329.80,58.50 L328.16,55.38 L325.82,58.50 L324.00,55.38 L322.18,58.50 L319.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
   <ellipse cx="321.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="326.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="322.44" cy="50.96" r="0.6" fill="#111"/>
   <circle cx="327.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.36084;0.36284;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.36324;0.36524;1" values="1;1;0;0"/>
 </g>
-<rect x="318" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="318" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="318" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="318" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M318.20,72.50 L318.20,65.22 Q318.20,59.50 324.00,59.50 Q329.80,59.50 329.80,65.22 L329.80,72.50 L328.16,69.38 L325.82,72.50 L324.00,69.38 L322.18,72.50 L319.84,69.38 Z" fill="#FF0000" opacity="0.92"/>
+  <ellipse cx="321.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="326.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="322.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="327.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.39635;0.39835;1" values="1;1;0;0"/>
+</g>
+<rect x="318" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M318.20,86.50 L318.20,79.22 Q318.20,73.50 324.00,73.50 Q329.80,73.50 329.80,79.22 L329.80,86.50 L328.16,83.38 L325.82,86.50 L324.00,83.38 L322.18,86.50 L319.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="321.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="326.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="322.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="327.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.40297;0.40497;1" values="1;1;0;0"/>
+</g>
+<rect x="318" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M318.20,100.50 L318.20,93.22 Q318.20,87.50 324.00,87.50 Q329.80,87.50 329.80,93.22 L329.80,100.50 L328.16,97.38 L325.82,100.50 L324.00,97.38 L322.18,100.50 L319.84,97.38 Z" fill="#FF0000" opacity="0.92"/>
+  <ellipse cx="321.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="326.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="322.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="327.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.40960;0.41160;1" values="1;1;0;0"/>
+</g>
 <rect x="318" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M318.20,114.50 L318.20,107.22 Q318.20,101.50 324.00,101.50 Q329.80,101.50 329.80,107.22 L329.80,114.50 L328.16,111.38 L325.82,114.50 L324.00,111.38 L322.18,114.50 L319.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M318.20,114.50 L318.20,107.22 Q318.20,101.50 324.00,101.50 Q329.80,101.50 329.80,107.22 L329.80,114.50 L328.16,111.38 L325.82,114.50 L324.00,111.38 L322.18,114.50 L319.84,111.38 Z" fill="#FFB852" opacity="0.92"/>
   <ellipse cx="321.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="326.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="322.44" cy="106.96" r="0.6" fill="#111"/>
   <circle cx="327.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.42663;0.42863;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.41622;0.41822;1" values="1;1;0;0"/>
 </g>
 <rect x="318" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="332" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M332.20,44.50 L332.20,37.22 Q332.20,31.50 338.00,31.50 Q343.80,31.50 343.80,37.22 L343.80,44.50 L342.16,41.38 L339.82,44.50 L338.00,41.38 L336.18,44.50 L333.84,41.38 Z" fill="#FFB852" opacity="0.92"/>
+  <path d="M332.20,44.50 L332.20,37.22 Q332.20,31.50 338.00,31.50 Q343.80,31.50 343.80,37.22 L343.80,44.50 L342.16,41.38 L339.82,44.50 L338.00,41.38 L336.18,44.50 L333.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="335.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="340.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="336.44" cy="36.96" r="0.6" fill="#111"/>
   <circle cx="341.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.37400;0.37600;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.37648;0.37848;1" values="1;1;0;0"/>
 </g>
 <rect x="332" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M332.20,58.50 L332.20,51.22 Q332.20,45.50 338.00,45.50 Q343.80,45.50 343.80,51.22 L343.80,58.50 L342.16,55.38 L339.82,58.50 L338.00,55.38 L336.18,58.50 L333.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M332.20,58.50 L332.20,51.22 Q332.20,45.50 338.00,45.50 Q343.80,45.50 343.80,51.22 L343.80,58.50 L342.16,55.38 L339.82,58.50 L338.00,55.38 L336.18,58.50 L333.84,55.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="335.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="340.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="336.44" cy="50.96" r="0.6" fill="#111"/>
   <circle cx="341.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.36742;0.36942;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.38311;0.38511;1" values="1;1;0;0"/>
 </g>
 <rect x="332" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M332.20,72.50 L332.20,65.22 Q332.20,59.50 338.00,59.50 Q343.80,59.50 343.80,65.22 L343.80,72.50 L342.16,69.38 L339.82,72.50 L338.00,69.38 L336.18,72.50 L333.84,69.38 Z" fill="#FF0000" opacity="0.92"/>
+  <path d="M332.20,72.50 L332.20,65.22 Q332.20,59.50 338.00,59.50 Q343.80,59.50 343.80,65.22 L343.80,72.50 L342.16,69.38 L339.82,72.50 L338.00,69.38 L336.18,72.50 L333.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="335.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="340.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="336.44" cy="64.96" r="0.6" fill="#111"/>
   <circle cx="341.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.40032;0.40232;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.38973;0.39173;1" values="1;1;0;0"/>
 </g>
 <rect x="332" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M332.20,86.50 L332.20,79.22 Q332.20,73.50 338.00,73.50 Q343.80,73.50 343.80,79.22 L343.80,86.50 L342.16,83.38 L339.82,86.50 L338.00,83.38 L336.18,86.50 L333.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
+  <path d="M332.20,86.50 L332.20,79.22 Q332.20,73.50 338.00,73.50 Q343.80,73.50 343.80,79.22 L343.80,86.50 L342.16,83.38 L339.82,86.50 L338.00,83.38 L336.18,86.50 L333.84,83.38 Z" fill="#FFB852" opacity="0.92"/>
   <ellipse cx="335.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="340.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="336.44" cy="78.96" r="0.6" fill="#111"/>
   <circle cx="341.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.40689;0.40889;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.44933;0.45133;1" values="1;1;0;0"/>
 </g>
 <rect x="332" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M332.20,100.50 L332.20,93.22 Q332.20,87.50 338.00,87.50 Q343.80,87.50 343.80,93.22 L343.80,100.50 L342.16,97.38 L339.82,100.50 L338.00,97.38 L336.18,100.50 L333.84,97.38 Z" fill="#FF0000" opacity="0.92"/>
+  <path d="M332.20,100.50 L332.20,93.22 Q332.20,87.50 338.00,87.50 Q343.80,87.50 343.80,93.22 L343.80,100.50 L342.16,97.38 L339.82,100.50 L338.00,97.38 L336.18,100.50 L333.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="335.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="340.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="336.44" cy="92.96" r="0.6" fill="#111"/>
   <circle cx="341.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.41347;0.41547;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.44271;0.44471;1" values="1;1;0;0"/>
 </g>
-<rect x="332" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M332.20,114.50 L332.20,107.22 Q332.20,101.50 338.00,101.50 Q343.80,101.50 343.80,107.22 L343.80,114.50 L342.16,111.38 L339.82,114.50 L338.00,111.38 L336.18,114.50 L333.84,111.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="335.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="340.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="336.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="341.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.42005;0.42205;1" values="1;1;0;0"/>
-</g>
+<rect x="332" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="332" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="346" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M346.20,44.50 L346.20,37.22 Q346.20,31.50 352.00,31.50 Q357.80,31.50 357.80,37.22 L357.80,44.50 L356.16,41.38 L353.82,44.50 L352.00,41.38 L350.18,44.50 L347.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="349.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="354.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="350.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="355.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.38058;0.38258;1" values="1;1;0;0"/>
-</g>
-<rect x="346" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M346.20,58.50 L346.20,51.22 Q346.20,45.50 352.00,45.50 Q357.80,45.50 357.80,51.22 L357.80,58.50 L356.16,55.38 L353.82,58.50 L352.00,55.38 L350.18,58.50 L347.84,55.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="349.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="354.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="350.44" cy="50.96" r="0.6" fill="#111"/>
-  <circle cx="355.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.38716;0.38916;1" values="1;1;0;0"/>
-</g>
-<rect x="346" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M346.20,72.50 L346.20,65.22 Q346.20,59.50 352.00,59.50 Q357.80,59.50 357.80,65.22 L357.80,72.50 L356.16,69.38 L353.82,72.50 L352.00,69.38 L350.18,72.50 L347.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="349.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="354.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="350.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="355.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.39374;0.39574;1" values="1;1;0;0"/>
-</g>
+<rect x="346" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="346" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="346" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="346" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M346.20,86.50 L346.20,79.22 Q346.20,73.50 352.00,73.50 Q357.80,73.50 357.80,79.22 L357.80,86.50 L356.16,83.38 L353.82,86.50 L352.00,83.38 L350.18,86.50 L347.84,83.38 Z" fill="#FFB852" opacity="0.92"/>
+  <path d="M346.20,86.50 L346.20,79.22 Q346.20,73.50 352.00,73.50 Q357.80,73.50 357.80,79.22 L357.80,86.50 L356.16,83.38 L353.82,86.50 L352.00,83.38 L350.18,86.50 L347.84,83.38 Z" fill="#FF0000" opacity="0.92"/>
   <ellipse cx="349.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="354.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="350.44" cy="78.96" r="0.6" fill="#111"/>
   <circle cx="355.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45295;0.45495;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45595;0.45795;1" values="1;1;0;0"/>
 </g>
 <rect x="346" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M346.20,100.50 L346.20,93.22 Q346.20,87.50 352.00,87.50 Q357.80,87.50 357.80,93.22 L357.80,100.50 L356.16,97.38 L353.82,100.50 L352.00,97.38 L350.18,100.50 L347.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <path d="M346.20,100.50 L346.20,93.22 Q346.20,87.50 352.00,87.50 Q357.80,87.50 357.80,93.22 L357.80,100.50 L356.16,97.38 L353.82,100.50 L352.00,97.38 L350.18,100.50 L347.84,97.38 Z" fill="#FFB852" opacity="0.92"/>
   <ellipse cx="349.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="354.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="350.44" cy="92.96" r="0.6" fill="#111"/>
   <circle cx="355.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.44637;0.44837;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.46258;0.46458;1" values="1;1;0;0"/>
 </g>
-<rect x="346" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="346" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M346.20,114.50 L346.20,107.22 Q346.20,101.50 352.00,101.50 Q357.80,101.50 357.80,107.22 L357.80,114.50 L356.16,111.38 L353.82,114.50 L352.00,111.38 L350.18,114.50 L347.84,111.38 Z" fill="#FF0000" opacity="0.92"/>
+  <ellipse cx="349.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="354.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="350.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="355.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.46920;0.47120;1" values="1;1;0;0"/>
+</g>
 <rect x="346" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="360" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="360" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="360" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="360" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M360.20,44.50 L360.20,37.22 Q360.20,31.50 366.00,31.50 Q371.80,31.50 371.80,37.22 L371.80,44.50 L370.16,41.38 L367.82,44.50 L366.00,41.38 L364.18,44.50 L361.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="363.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="368.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="364.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="369.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.50893;0.51093;1" values="1;1;0;0"/>
+</g>
+<rect x="360" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M360.20,58.50 L360.20,51.22 Q360.20,45.50 366.00,45.50 Q371.80,45.50 371.80,51.22 L371.80,58.50 L370.16,55.38 L367.82,58.50 L366.00,55.38 L364.18,58.50 L361.84,55.38 Z" fill="#FFB852" opacity="0.92"/>
+  <ellipse cx="363.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="368.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="364.44" cy="50.96" r="0.6" fill="#111"/>
+  <circle cx="369.12" cy="50.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.50231;0.50431;1" values="1;1;0;0"/>
+</g>
+<rect x="360" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M360.20,72.50 L360.20,65.22 Q360.20,59.50 366.00,59.50 Q371.80,59.50 371.80,65.22 L371.80,72.50 L370.16,69.38 L367.82,72.50 L366.00,69.38 L364.18,72.50 L361.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="363.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="368.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="364.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="369.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.49569;0.49769;1" values="1;1;0;0"/>
+</g>
 <rect x="360" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M360.20,86.50 L360.20,79.22 Q360.20,73.50 366.00,73.50 Q371.80,73.50 371.80,79.22 L371.80,86.50 L370.16,83.38 L367.82,86.50 L366.00,83.38 L364.18,86.50 L361.84,83.38 Z" fill="#FF0000" opacity="0.92"/>
+  <path d="M360.20,86.50 L360.20,79.22 Q360.20,73.50 366.00,73.50 Q371.80,73.50 371.80,79.22 L371.80,86.50 L370.16,83.38 L367.82,86.50 L366.00,83.38 L364.18,86.50 L361.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
   <ellipse cx="363.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="368.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="364.44" cy="78.96" r="0.6" fill="#111"/>
   <circle cx="369.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.45953;0.46153;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.48907;0.49107;1" values="1;1;0;0"/>
 </g>
-<rect x="360" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M360.20,100.50 L360.20,93.22 Q360.20,87.50 366.00,87.50 Q371.80,87.50 371.80,93.22 L371.80,100.50 L370.16,97.38 L367.82,100.50 L366.00,97.38 L364.18,100.50 L361.84,97.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="363.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="368.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="364.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="369.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.46611;0.46811;1" values="1;1;0;0"/>
-</g>
+<rect x="360" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="360" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M360.20,114.50 L360.20,107.22 Q360.20,101.50 366.00,101.50 Q371.80,101.50 371.80,107.22 L371.80,114.50 L370.16,111.38 L367.82,114.50 L366.00,111.38 L364.18,114.50 L361.84,111.38 Z" fill="#FF0000" opacity="0.92"/>
+  <path d="M360.20,114.50 L360.20,107.22 Q360.20,101.50 366.00,101.50 Q371.80,101.50 371.80,107.22 L371.80,114.50 L370.16,111.38 L367.82,114.50 L366.00,111.38 L364.18,114.50 L361.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
   <ellipse cx="363.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <ellipse cx="368.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="364.44" cy="106.96" r="0.6" fill="#111"/>
   <circle cx="369.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.47268;0.47468;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.47582;0.47782;1" values="1;1;0;0"/>
 </g>
 <rect x="360" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="374" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
@@ -562,58 +602,34 @@
   <ellipse cx="382.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="378.44" cy="36.96" r="0.6" fill="#111"/>
   <circle cx="383.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.51216;0.51416;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.51556;0.51756;1" values="1;1;0;0"/>
 </g>
-<rect x="374" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<rect x="374" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="374" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="374" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="374" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
-  <path d="M374.20,58.50 L374.20,51.22 Q374.20,45.50 380.00,45.50 Q385.80,45.50 385.80,51.22 L385.80,58.50 L384.16,55.38 L381.82,58.50 L380.00,55.38 L378.18,58.50 L375.84,55.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="377.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="382.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="378.44" cy="50.96" r="0.6" fill="#111"/>
-  <circle cx="383.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.50558;0.50758;1" values="1;1;0;0"/>
+  <path d="M374.20,100.50 L374.20,93.22 Q374.20,87.50 380.00,87.50 Q385.80,87.50 385.80,93.22 L385.80,100.50 L384.16,97.38 L381.82,100.50 L380.00,97.38 L378.18,100.50 L375.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="377.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="382.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="378.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="383.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.56854;0.57054;1" values="1;1;0;0"/>
 </g>
-<rect x="374" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M374.20,72.50 L374.20,65.22 Q374.20,59.50 380.00,59.50 Q385.80,59.50 385.80,65.22 L385.80,72.50 L384.16,69.38 L381.82,72.50 L380.00,69.38 L378.18,72.50 L375.84,69.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="377.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="382.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="378.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="383.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.49900;0.50100;1" values="1;1;0;0"/>
-</g>
-<rect x="374" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M374.20,86.50 L374.20,79.22 Q374.20,73.50 380.00,73.50 Q385.80,73.50 385.80,79.22 L385.80,86.50 L384.16,83.38 L381.82,86.50 L380.00,83.38 L378.18,86.50 L375.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="377.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="382.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="378.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="383.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.49242;0.49442;1" values="1;1;0;0"/>
-</g>
-<rect x="374" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="374" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M374.20,114.50 L374.20,107.22 Q374.20,101.50 380.00,101.50 Q385.80,101.50 385.80,107.22 L385.80,114.50 L384.16,111.38 L381.82,114.50 L380.00,111.38 L378.18,114.50 L375.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="377.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="382.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="378.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="383.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.47926;0.48126;1" values="1;1;0;0"/>
-</g>
+<rect x="374" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="374" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="388" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M388.20,44.50 L388.20,37.22 Q388.20,31.50 394.00,31.50 Q399.80,31.50 399.80,37.22 L399.80,44.50 L398.16,41.38 L395.82,44.50 L394.00,41.38 L392.18,44.50 L389.84,41.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="391.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="396.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="392.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="397.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.51874;0.52074;1" values="1;1;0;0"/>
-</g>
+<rect x="388" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="388" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="388" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="388" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="388" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M388.20,86.50 L388.20,79.22 Q388.20,73.50 394.00,73.50 Q399.80,73.50 399.80,79.22 L399.80,86.50 L398.16,83.38 L395.82,86.50 L394.00,83.38 L392.18,86.50 L389.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="391.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="396.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="392.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="397.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.55529;0.55729;1" values="1;1;0;0"/>
+</g>
 <rect x="388" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
   <path d="M388.20,100.50 L388.20,93.22 Q388.20,87.50 394.00,87.50 Q399.80,87.50 399.80,93.22 L399.80,100.50 L398.16,97.38 L395.82,100.50 L394.00,97.38 L392.18,100.50 L389.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
@@ -621,13 +637,29 @@
   <ellipse cx="396.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="392.44" cy="92.96" r="0.6" fill="#111"/>
   <circle cx="397.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.57137;0.57337;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.56191;0.56391;1" values="1;1;0;0"/>
 </g>
 <rect x="388" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="388" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="402" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="402" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="402" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="402" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M402.20,58.50 L402.20,51.22 Q402.20,45.50 408.00,45.50 Q413.80,45.50 413.80,51.22 L413.80,58.50 L412.16,55.38 L409.82,58.50 L408.00,55.38 L406.18,58.50 L403.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="405.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="410.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="406.44" cy="50.96" r="0.6" fill="#111"/>
+  <circle cx="411.12" cy="50.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.53542;0.53742;1" values="1;1;0;0"/>
+</g>
+<rect x="402" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M402.20,72.50 L402.20,65.22 Q402.20,59.50 408.00,59.50 Q413.80,59.50 413.80,65.22 L413.80,72.50 L412.16,69.38 L409.82,72.50 L408.00,69.38 L406.18,72.50 L403.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="405.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="410.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="406.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="411.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.54205;0.54405;1" values="1;1;0;0"/>
+</g>
 <rect x="402" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
 <g>
   <path d="M402.20,86.50 L402.20,79.22 Q402.20,73.50 408.00,73.50 Q413.80,73.50 413.80,79.22 L413.80,86.50 L412.16,83.38 L409.82,86.50 L408.00,83.38 L406.18,86.50 L403.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
@@ -635,47 +667,15 @@
   <ellipse cx="410.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
   <circle cx="406.44" cy="78.96" r="0.6" fill="#111"/>
   <circle cx="411.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.55821;0.56021;1" values="1;1;0;0"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.54867;0.55067;1" values="1;1;0;0"/>
 </g>
-<rect x="402" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M402.20,100.50 L402.20,93.22 Q402.20,87.50 408.00,87.50 Q413.80,87.50 413.80,93.22 L413.80,100.50 L412.16,97.38 L409.82,100.50 L408.00,97.38 L406.18,100.50 L403.84,97.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="405.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="410.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="406.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="411.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.56479;0.56679;1" values="1;1;0;0"/>
-</g>
+<rect x="402" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="402" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="402" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="416" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="416" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M416.20,58.50 L416.20,51.22 Q416.20,45.50 422.00,45.50 Q427.80,45.50 427.80,51.22 L427.80,58.50 L426.16,55.38 L423.82,58.50 L422.00,55.38 L420.18,58.50 L417.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="419.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="424.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="420.44" cy="50.96" r="0.6" fill="#111"/>
-  <circle cx="425.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.53847;0.54047;1" values="1;1;0;0"/>
-</g>
-<rect x="416" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M416.20,72.50 L416.20,65.22 Q416.20,59.50 422.00,59.50 Q427.80,59.50 427.80,65.22 L427.80,72.50 L426.16,69.38 L423.82,72.50 L422.00,69.38 L420.18,72.50 L417.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="419.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="424.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="420.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="425.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.54505;0.54705;1" values="1;1;0;0"/>
-</g>
-<rect x="416" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M416.20,86.50 L416.20,79.22 Q416.20,73.50 422.00,73.50 Q427.80,73.50 427.80,79.22 L427.80,86.50 L426.16,83.38 L423.82,86.50 L422.00,83.38 L420.18,86.50 L417.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="419.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="424.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="420.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="425.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.55163;0.55363;1" values="1;1;0;0"/>
-</g>
+<rect x="416" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="416" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="416" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="416" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="416" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="416" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -684,32 +684,32 @@
 <rect x="430" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="430" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="430" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="430" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="430" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M430.20,114.50 L430.20,107.22 Q430.20,101.50 436.00,101.50 Q441.80,101.50 441.80,107.22 L441.80,114.50 L440.16,111.38 L437.82,114.50 L436.00,111.38 L434.18,114.50 L431.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="433.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="438.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="434.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="439.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.60165;0.60365;1" values="1;1;0;0"/>
+</g>
 <rect x="430" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="444" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="444" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M444.20,44.50 L444.20,37.22 Q444.20,31.50 450.00,31.50 Q455.80,31.50 455.80,37.22 L455.80,44.50 L454.16,41.38 L451.82,44.50 L450.00,41.38 L448.18,44.50 L445.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="447.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="452.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="448.44" cy="36.96" r="0.6" fill="#111"/>
+  <circle cx="453.12" cy="36.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.89304;0.89504;1" values="1;1;0;0"/>
+</g>
 <rect x="444" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="444" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="444" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="444" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="444" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M444.20,114.50 L444.20,107.22 Q444.20,101.50 450.00,101.50 Q455.80,101.50 455.80,107.22 L455.80,114.50 L454.16,111.38 L451.82,114.50 L450.00,111.38 L448.18,114.50 L445.84,111.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="447.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="452.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="448.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="453.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.60426;0.60626;1" values="1;1;0;0"/>
-</g>
+<rect x="444" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="444" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="458" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M458.20,44.50 L458.20,37.22 Q458.20,31.50 464.00,31.50 Q469.80,31.50 469.80,37.22 L469.80,44.50 L468.16,41.38 L465.82,44.50 L464.00,41.38 L462.18,44.50 L459.84,41.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="461.66" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="466.34" cy="36.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="462.44" cy="36.96" r="0.6" fill="#111"/>
-  <circle cx="467.12" cy="36.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.89374;0.89574;1" values="1;1;0;0"/>
-</g>
+<rect x="458" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="458" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="458" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="458" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -729,92 +729,92 @@
 <rect x="486" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="486" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="486" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="486" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="486" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M486.20,128.50 L486.20,121.22 Q486.20,115.50 492.00,115.50 Q497.80,115.50 497.80,121.22 L497.80,128.50 L496.16,125.38 L493.82,128.50 L492.00,125.38 L490.18,128.50 L487.84,125.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="489.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="494.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="490.44" cy="120.96" r="0.6" fill="#111"/>
+  <circle cx="495.12" cy="120.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.63476;0.63676;1" values="1;1;0;0"/>
+</g>
 <rect x="500" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="500" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="500" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="500" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="500" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M500.20,86.50 L500.20,79.22 Q500.20,73.50 506.00,73.50 Q511.80,73.50 511.80,79.22 L511.80,86.50 L510.16,83.38 L507.82,86.50 L506.00,83.38 L504.18,86.50 L501.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="503.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="508.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="504.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="509.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66125;0.66325;1" values="1;1;0;0"/>
+</g>
 <rect x="500" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="500" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="500" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M500.20,128.50 L500.20,121.22 Q500.20,115.50 506.00,115.50 Q511.80,115.50 511.80,121.22 L511.80,128.50 L510.16,125.38 L507.82,128.50 L506.00,125.38 L504.18,128.50 L501.84,125.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="503.66" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="508.34" cy="120.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="504.44" cy="120.96" r="0.6" fill="#111"/>
-  <circle cx="509.12" cy="120.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.63716;0.63916;1" values="1;1;0;0"/>
-</g>
+<rect x="500" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="514" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M514.20,86.50 L514.20,79.22 Q514.20,73.50 520.00,73.50 Q525.80,73.50 525.80,79.22 L525.80,86.50 L524.16,83.38 L521.82,86.50 L520.00,83.38 L518.18,86.50 L515.84,83.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="517.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="522.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="518.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="523.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.66347;0.66547;1" values="1;1;0;0"/>
-</g>
+<rect x="514" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="514" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="528" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="528" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="528" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="528" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="528" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="528" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M528.20,72.50 L528.20,65.22 Q528.20,59.50 534.00,59.50 Q539.80,59.50 539.80,65.22 L539.80,72.50 L538.16,69.38 L535.82,72.50 L534.00,69.38 L532.18,72.50 L529.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="531.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="536.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="532.44" cy="64.96" r="0.6" fill="#111"/>
+  <circle cx="537.12" cy="64.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.68112;0.68312;1" values="1;1;0;0"/>
+</g>
+<rect x="528" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M528.20,86.50 L528.20,79.22 Q528.20,73.50 534.00,73.50 Q539.80,73.50 539.80,79.22 L539.80,86.50 L538.16,83.38 L535.82,86.50 L534.00,83.38 L532.18,86.50 L529.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="531.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="536.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="532.44" cy="78.96" r="0.6" fill="#111"/>
+  <circle cx="537.12" cy="78.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.67450;0.67650;1" values="1;1;0;0"/>
+</g>
+<rect x="528" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M528.20,100.50 L528.20,93.22 Q528.20,87.50 534.00,87.50 Q539.80,87.50 539.80,93.22 L539.80,100.50 L538.16,97.38 L535.82,100.50 L534.00,97.38 L532.18,100.50 L529.84,97.38 Z" fill="#FFB852" opacity="0.92"/>
+  <ellipse cx="531.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="536.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="532.44" cy="92.96" r="0.6" fill="#111"/>
+  <circle cx="537.12" cy="92.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.69436;0.69636;1" values="1;1;0;0"/>
+</g>
 <rect x="528" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="528" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="542" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="542" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="542" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M542.20,72.50 L542.20,65.22 Q542.20,59.50 548.00,59.50 Q553.80,59.50 553.80,65.22 L553.80,72.50 L552.16,69.38 L549.82,72.50 L548.00,69.38 L546.18,72.50 L543.84,69.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="545.66" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="550.34" cy="64.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="546.44" cy="64.96" r="0.6" fill="#111"/>
-  <circle cx="551.12" cy="64.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.68321;0.68521;1" values="1;1;0;0"/>
-</g>
-<rect x="542" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M542.20,86.50 L542.20,79.22 Q542.20,73.50 548.00,73.50 Q553.80,73.50 553.80,79.22 L553.80,86.50 L552.16,83.38 L549.82,86.50 L548.00,83.38 L546.18,86.50 L543.84,83.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="545.66" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="550.34" cy="78.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="546.44" cy="78.96" r="0.6" fill="#111"/>
-  <circle cx="551.12" cy="78.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.67663;0.67863;1" values="1;1;0;0"/>
-</g>
-<rect x="542" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M542.20,100.50 L542.20,93.22 Q542.20,87.50 548.00,87.50 Q553.80,87.50 553.80,93.22 L553.80,100.50 L552.16,97.38 L549.82,100.50 L548.00,97.38 L546.18,100.50 L543.84,97.38 Z" fill="#FFB852" opacity="0.92"/>
-  <ellipse cx="545.66" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="550.34" cy="92.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="546.44" cy="92.96" r="0.6" fill="#111"/>
-  <circle cx="551.12" cy="92.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.69637;0.69837;1" values="1;1;0;0"/>
-</g>
+<rect x="542" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="542" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="542" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="542" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="542" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="556" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="556" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="556" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M556.20,58.50 L556.20,51.22 Q556.20,45.50 562.00,45.50 Q567.80,45.50 567.80,51.22 L567.80,58.50 L566.16,55.38 L563.82,58.50 L562.00,55.38 L560.18,58.50 L557.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
+  <ellipse cx="559.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="564.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="560.44" cy="50.96" r="0.6" fill="#111"/>
+  <circle cx="565.12" cy="50.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.72748;0.72948;1" values="1;1;0;0"/>
+</g>
 <rect x="556" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="556" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="556" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="556" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="556" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="570" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="570" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M570.20,58.50 L570.20,51.22 Q570.20,45.50 576.00,45.50 Q581.80,45.50 581.80,51.22 L581.80,58.50 L580.16,55.38 L577.82,58.50 L576.00,55.38 L574.18,58.50 L571.84,55.38 Z" fill="#6edff6" opacity="0.92"/>
-  <ellipse cx="573.66" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="578.34" cy="50.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="574.44" cy="50.96" r="0.6" fill="#111"/>
-  <circle cx="579.12" cy="50.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.72926;0.73126;1" values="1;1;0;0"/>
-</g>
+<rect x="570" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="570" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="570" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="570" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -839,22 +839,22 @@
 <rect x="612" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="612" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="612" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="612" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
+<rect x="612" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
+<g>
+  <path d="M612.20,114.50 L612.20,107.22 Q612.20,101.50 618.00,101.50 Q623.80,101.50 623.80,107.22 L623.80,114.50 L622.16,111.38 L619.82,114.50 L618.00,111.38 L616.18,114.50 L613.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
+  <ellipse cx="615.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <ellipse cx="620.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
+  <circle cx="616.44" cy="106.96" r="0.6" fill="#111"/>
+  <circle cx="621.12" cy="106.96" r="0.6" fill="#111"/>
+  <animate attributeName="opacity" dur="26.43s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.78046;0.78246;1" values="1;1;0;0"/>
+</g>
 <rect x="612" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="60" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="74" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<rect x="626" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.15"/>
-<g>
-  <path d="M626.20,114.50 L626.20,107.22 Q626.20,101.50 632.00,101.50 Q637.80,101.50 637.80,107.22 L637.80,114.50 L636.16,111.38 L633.82,114.50 L632.00,111.38 L630.18,114.50 L627.84,111.38 Z" fill="#FFB8FF" opacity="0.92"/>
-  <ellipse cx="629.66" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <ellipse cx="634.34" cy="106.31" rx="1.3" ry="1.4" fill="white"/>
-  <circle cx="630.44" cy="106.96" r="0.6" fill="#111"/>
-  <circle cx="635.12" cy="106.96" r="0.6" fill="#111"/>
-  <animate attributeName="opacity" dur="26.60s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.78189;0.78389;1" values="1;1;0;0"/>
-</g>
+<rect x="626" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="626" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="640" y="32" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="640" y="46" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
@@ -926,7 +926,7 @@
 <rect x="766" y="88" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="766" y="102" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
 <rect x="766" y="116" width="12" height="12" rx="2" fill="#ebedf0" opacity="0.9"/>
-<path id="mplt" d="M44.00,38.00 L58.00,38.00 L72.00,38.00 L86.00,38.00 L100.00,38.00 L100.00,52.00 L100.00,66.00 L86.00,66.00 L86.00,80.00 L86.00,94.00 L86.00,108.00 L86.00,122.00 L100.00,122.00 L100.00,108.00 L100.00,94.00 L114.00,94.00 L128.00,94.00 L128.00,108.00 L142.00,108.00 L156.00,108.00 L170.00,108.00 L170.00,122.00 L184.00,122.00 L184.00,108.00 L184.00,94.00 L184.00,80.00 L184.00,66.00 L170.00,66.00 L184.00,66.00 L184.00,52.00 L184.00,38.00 L198.00,38.00 L212.00,38.00 L212.00,52.00 L212.00,66.00 L212.00,80.00 L212.00,94.00 L212.00,108.00 L212.00,122.00 L226.00,122.00 L240.00,122.00 L254.00,122.00 L268.00,122.00 L282.00,122.00 L296.00,122.00 L310.00,122.00 L310.00,108.00 L310.00,94.00 L310.00,80.00 L310.00,66.00 L296.00,66.00 L296.00,52.00 L296.00,38.00 L310.00,38.00 L310.00,52.00 L324.00,52.00 L338.00,52.00 L338.00,38.00 L352.00,38.00 L352.00,52.00 L352.00,66.00 L338.00,66.00 L338.00,80.00 L338.00,94.00 L338.00,108.00 L324.00,108.00 L338.00,108.00 L352.00,108.00 L352.00,94.00 L352.00,80.00 L366.00,80.00 L366.00,94.00 L366.00,108.00 L380.00,108.00 L380.00,94.00 L380.00,80.00 L380.00,66.00 L380.00,52.00 L380.00,38.00 L394.00,38.00 L408.00,38.00 L422.00,38.00 L422.00,52.00 L422.00,66.00 L422.00,80.00 L408.00,80.00 L408.00,94.00 L394.00,94.00 L408.00,94.00 L422.00,94.00 L436.00,94.00 L450.00,94.00 L450.00,108.00 L464.00,108.00 L478.00,108.00 L492.00,108.00 L506.00,108.00 L506.00,122.00 L520.00,122.00 L520.00,108.00 L520.00,94.00 L520.00,80.00 L534.00,80.00 L548.00,80.00 L548.00,66.00 L548.00,80.00 L548.00,94.00 L562.00,94.00 L576.00,94.00 L576.00,80.00 L576.00,66.00 L576.00,52.00 L590.00,52.00 L604.00,52.00 L618.00,52.00 L632.00,52.00 L632.00,66.00 L632.00,80.00 L632.00,94.00 L632.00,108.00 L618.00,108.00 L604.00,108.00 L590.00,108.00 L576.00,108.00 L562.00,108.00 L548.00,108.00 L534.00,108.00 L520.00,108.00 L506.00,108.00 L492.00,108.00 L478.00,108.00 L464.00,108.00 L464.00,94.00 L464.00,80.00 L464.00,66.00 L464.00,52.00 L464.00,38.00 L450.00,38.00 L436.00,38.00 L422.00,38.00 L408.00,38.00 L394.00,38.00 L380.00,38.00 L366.00,38.00 L352.00,38.00 L338.00,38.00 L324.00,38.00 L310.00,38.00 L296.00,38.00 L282.00,38.00 L282.00,52.00 L282.00,66.00 L282.00,80.00" fill="none" stroke="none" visibility="hidden"/>
+<path id="mplt" d="M44.00,38.00 L58.00,38.00 L72.00,38.00 L86.00,38.00 L86.00,52.00 L86.00,66.00 L72.00,66.00 L72.00,80.00 L72.00,94.00 L72.00,108.00 L72.00,122.00 L86.00,122.00 L86.00,108.00 L86.00,94.00 L100.00,94.00 L114.00,94.00 L114.00,108.00 L128.00,108.00 L142.00,108.00 L156.00,108.00 L156.00,122.00 L170.00,122.00 L170.00,108.00 L170.00,94.00 L170.00,80.00 L170.00,66.00 L156.00,66.00 L170.00,66.00 L170.00,52.00 L170.00,38.00 L184.00,38.00 L198.00,38.00 L198.00,52.00 L198.00,66.00 L198.00,80.00 L198.00,94.00 L198.00,108.00 L198.00,122.00 L212.00,122.00 L226.00,122.00 L240.00,122.00 L254.00,122.00 L268.00,122.00 L282.00,122.00 L296.00,122.00 L296.00,108.00 L296.00,94.00 L296.00,80.00 L296.00,66.00 L282.00,66.00 L282.00,52.00 L282.00,38.00 L296.00,38.00 L296.00,52.00 L310.00,52.00 L324.00,52.00 L324.00,38.00 L338.00,38.00 L338.00,52.00 L338.00,66.00 L324.00,66.00 L324.00,80.00 L324.00,94.00 L324.00,108.00 L310.00,108.00 L324.00,108.00 L338.00,108.00 L338.00,94.00 L338.00,80.00 L352.00,80.00 L352.00,94.00 L352.00,108.00 L366.00,108.00 L366.00,94.00 L366.00,80.00 L366.00,66.00 L366.00,52.00 L366.00,38.00 L380.00,38.00 L394.00,38.00 L408.00,38.00 L408.00,52.00 L408.00,66.00 L408.00,80.00 L394.00,80.00 L394.00,94.00 L380.00,94.00 L394.00,94.00 L408.00,94.00 L422.00,94.00 L436.00,94.00 L436.00,108.00 L450.00,108.00 L464.00,108.00 L478.00,108.00 L492.00,108.00 L492.00,122.00 L506.00,122.00 L506.00,108.00 L506.00,94.00 L506.00,80.00 L520.00,80.00 L534.00,80.00 L534.00,66.00 L534.00,80.00 L534.00,94.00 L548.00,94.00 L562.00,94.00 L562.00,80.00 L562.00,66.00 L562.00,52.00 L576.00,52.00 L590.00,52.00 L604.00,52.00 L618.00,52.00 L618.00,66.00 L618.00,80.00 L618.00,94.00 L618.00,108.00 L604.00,108.00 L590.00,108.00 L576.00,108.00 L562.00,108.00 L548.00,108.00 L534.00,108.00 L520.00,108.00 L506.00,108.00 L492.00,108.00 L478.00,108.00 L464.00,108.00 L450.00,108.00 L450.00,94.00 L450.00,80.00 L450.00,66.00 L450.00,52.00 L450.00,38.00 L436.00,38.00 L422.00,38.00 L408.00,38.00 L394.00,38.00 L380.00,38.00 L366.00,38.00 L352.00,38.00 L338.00,38.00 L324.00,38.00 L310.00,38.00 L296.00,38.00 L282.00,38.00 L268.00,38.00 L268.00,52.00 L268.00,66.00 L268.00,80.00" fill="none" stroke="none" visibility="hidden"/>
 <g>
   <g>
     <g class="pf0" shape-rendering="crispEdges"><rect x="-3.38" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="7.43" width="1.35" height="1.35" fill="#ffea00"/></g>
@@ -934,9 +934,9 @@
     <g class="pf2" shape-rendering="crispEdges"><rect x="-3.38" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-8.78" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="-4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="-3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="-2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="-0.67" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="0.68" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="2.03" width="1.35" height="1.35" fill="#ffea00"/><rect x="-8.78" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="7.43" y="3.38" width="1.35" height="1.35" fill="#ffea00"/><rect x="-7.43" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="6.08" y="4.72" width="1.35" height="1.35" fill="#ffea00"/><rect x="-6.08" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-4.72" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="3.38" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="4.72" y="6.08" width="1.35" height="1.35" fill="#ffea00"/><rect x="-3.38" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-2.03" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="-0.67" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="0.68" y="7.43" width="1.35" height="1.35" fill="#ffea00"/><rect x="2.03" y="7.43" width="1.35" height="1.35" fill="#ffea00"/></g>
     <rect x="-3.04" y="-4.46" width="2.03" height="2.03" fill="#111"/>
     <rect x="-2.43" y="-3.98" width="0.68" height="0.68" fill="white" opacity="0.75"/>
-    <animateTransform attributeName="transform" type="rotate" additive="sum" calcMode="discrete" keyTimes="0.00000;0.00658;0.01316;0.01974;0.02632;0.03289;0.03947;0.04605;0.05263;0.05921;0.06579;0.07237;0.07895;0.08553;0.09211;0.09868;0.10526;0.11184;0.11842;0.12500;0.13158;0.13816;0.14474;0.15132;0.15789;0.16447;0.17105;0.17763;0.18421;0.19079;0.19737;0.20395;0.21053;0.21711;0.22368;0.23026;0.23684;0.24342;0.25000;0.25658;0.26316;0.26974;0.27632;0.28289;0.28947;0.29605;0.30263;0.30921;0.31579;0.32237;0.32895;0.33553;0.34211;0.34868;0.35526;0.36184;0.36842;0.37500;0.38158;0.38816;0.39474;0.40132;0.40789;0.41447;0.42105;0.42763;0.43421;0.44079;0.44737;0.45395;0.46053;0.46711;0.47368;0.48026;0.48684;0.49342;0.50000;0.50658;0.51316;0.51974;0.52632;0.53289;0.53947;0.54605;0.55263;0.55921;0.56579;0.57237;0.57895;0.58553;0.59211;0.59868;0.60526;0.61184;0.61842;0.62500;0.63158;0.63816;0.64474;0.65132;0.65789;0.66447;0.67105;0.67763;0.68421;0.69079;0.69737;0.70395;0.71053;0.71711;0.72368;0.73026;0.73684;0.74342;0.75000;0.75658;0.76316;0.76974;0.77632;0.78289;0.78947;0.79605;0.80263;0.80921;0.81579;0.82237;0.82895;0.83553;0.84211;0.84868;0.85526;0.86184;0.86842;0.87500;0.88158;0.88816;0.89474;0.90132;0.90789;0.91447;0.92105;0.92763;0.93421;0.94079;0.94737;0.95395;0.96053;0.96711;0.97368;0.98026;0.98684;0.99342;1.00000" values="0;0;0;0;90;90;180;90;90;90;90;0;270;270;0;0;90;0;0;0;90;0;270;270;270;270;180;0;270;270;0;0;90;90;90;90;90;90;0;0;0;0;0;0;0;270;270;270;270;180;270;270;0;90;0;0;270;0;90;90;180;90;90;90;180;0;0;270;270;0;90;90;0;270;270;270;270;270;0;0;0;90;90;90;180;90;180;0;0;0;0;90;0;0;0;0;90;0;270;270;270;0;0;270;90;90;0;0;270;270;270;0;0;0;0;90;90;90;90;180;180;180;180;180;180;180;180;180;180;180;180;270;270;270;270;270;180;180;180;180;180;180;180;180;180;180;180;180;180;90;90;90;0" dur="26.60s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="rotate" additive="sum" calcMode="discrete" keyTimes="0.00000;0.00662;0.01325;0.01987;0.02649;0.03311;0.03974;0.04636;0.05298;0.05960;0.06623;0.07285;0.07947;0.08609;0.09272;0.09934;0.10596;0.11258;0.11921;0.12583;0.13245;0.13907;0.14570;0.15232;0.15894;0.16556;0.17219;0.17881;0.18543;0.19205;0.19868;0.20530;0.21192;0.21854;0.22517;0.23179;0.23841;0.24503;0.25166;0.25828;0.26490;0.27152;0.27815;0.28477;0.29139;0.29801;0.30464;0.31126;0.31788;0.32450;0.33113;0.33775;0.34437;0.35099;0.35762;0.36424;0.37086;0.37748;0.38411;0.39073;0.39735;0.40397;0.41060;0.41722;0.42384;0.43046;0.43709;0.44371;0.45033;0.45695;0.46358;0.47020;0.47682;0.48344;0.49007;0.49669;0.50331;0.50993;0.51656;0.52318;0.52980;0.53642;0.54305;0.54967;0.55629;0.56291;0.56954;0.57616;0.58278;0.58940;0.59603;0.60265;0.60927;0.61589;0.62252;0.62914;0.63576;0.64238;0.64901;0.65563;0.66225;0.66887;0.67550;0.68212;0.68874;0.69536;0.70199;0.70861;0.71523;0.72185;0.72848;0.73510;0.74172;0.74834;0.75497;0.76159;0.76821;0.77483;0.78146;0.78808;0.79470;0.80132;0.80795;0.81457;0.82119;0.82781;0.83444;0.84106;0.84768;0.85430;0.86093;0.86755;0.87417;0.88079;0.88742;0.89404;0.90066;0.90728;0.91391;0.92053;0.92715;0.93377;0.94040;0.94702;0.95364;0.96026;0.96689;0.97351;0.98013;0.98675;0.99338;1.00000" values="0;0;0;90;90;180;90;90;90;90;0;270;270;0;0;90;0;0;0;90;0;270;270;270;270;180;0;270;270;0;0;90;90;90;90;90;90;0;0;0;0;0;0;0;270;270;270;270;180;270;270;0;90;0;0;270;0;90;90;180;90;90;90;180;0;0;270;270;0;90;90;0;270;270;270;270;270;0;0;0;90;90;90;180;90;180;0;0;0;0;90;0;0;0;0;90;0;270;270;270;0;0;270;90;90;0;0;270;270;270;0;0;0;0;90;90;90;90;180;180;180;180;180;180;180;180;180;180;180;180;270;270;270;270;270;180;180;180;180;180;180;180;180;180;180;180;180;180;90;90;90;0" dur="26.43s" repeatCount="indefinite"/>
   </g>
-  <animateMotion dur="26.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00658;0.01316;0.01974;0.02632;0.03289;0.03947;0.04605;0.05263;0.05921;0.06579;0.07237;0.07895;0.08553;0.09211;0.09868;0.10526;0.11184;0.11842;0.12500;0.13158;0.13816;0.14474;0.15132;0.15789;0.16447;0.17105;0.17763;0.18421;0.19079;0.19737;0.20395;0.21053;0.21711;0.22368;0.23026;0.23684;0.24342;0.25000;0.25658;0.26316;0.26974;0.27632;0.28289;0.28947;0.29605;0.30263;0.30921;0.31579;0.32237;0.32895;0.33553;0.34211;0.34868;0.35526;0.36184;0.36842;0.37500;0.38158;0.38816;0.39474;0.40132;0.40789;0.41447;0.42105;0.42763;0.43421;0.44079;0.44737;0.45395;0.46053;0.46711;0.47368;0.48026;0.48684;0.49342;0.50000;0.50658;0.51316;0.51974;0.52632;0.53289;0.53947;0.54605;0.55263;0.55921;0.56579;0.57237;0.57895;0.58553;0.59211;0.59868;0.60526;0.61184;0.61842;0.62500;0.63158;0.63816;0.64474;0.65132;0.65789;0.66447;0.67105;0.67763;0.68421;0.69079;0.69737;0.70395;0.71053;0.71711;0.72368;0.73026;0.73684;0.74342;0.75000;0.75658;0.76316;0.76974;0.77632;0.78289;0.78947;0.79605;0.80263;0.80921;0.81579;0.82237;0.82895;0.83553;0.84211;0.84868;0.85526;0.86184;0.86842;0.87500;0.88158;0.88816;0.89474;0.90132;0.90789;0.91447;0.92105;0.92763;0.93421;0.94079;0.94737;0.95395;0.96053;0.96711;0.97368;0.98026;0.98684;0.99342;1.00000" keyTimes="0.00000;0.00658;0.01316;0.01974;0.02632;0.03289;0.03947;0.04605;0.05263;0.05921;0.06579;0.07237;0.07895;0.08553;0.09211;0.09868;0.10526;0.11184;0.11842;0.12500;0.13158;0.13816;0.14474;0.15132;0.15789;0.16447;0.17105;0.17763;0.18421;0.19079;0.19737;0.20395;0.21053;0.21711;0.22368;0.23026;0.23684;0.24342;0.25000;0.25658;0.26316;0.26974;0.27632;0.28289;0.28947;0.29605;0.30263;0.30921;0.31579;0.32237;0.32895;0.33553;0.34211;0.34868;0.35526;0.36184;0.36842;0.37500;0.38158;0.38816;0.39474;0.40132;0.40789;0.41447;0.42105;0.42763;0.43421;0.44079;0.44737;0.45395;0.46053;0.46711;0.47368;0.48026;0.48684;0.49342;0.50000;0.50658;0.51316;0.51974;0.52632;0.53289;0.53947;0.54605;0.55263;0.55921;0.56579;0.57237;0.57895;0.58553;0.59211;0.59868;0.60526;0.61184;0.61842;0.62500;0.63158;0.63816;0.64474;0.65132;0.65789;0.66447;0.67105;0.67763;0.68421;0.69079;0.69737;0.70395;0.71053;0.71711;0.72368;0.73026;0.73684;0.74342;0.75000;0.75658;0.76316;0.76974;0.77632;0.78289;0.78947;0.79605;0.80263;0.80921;0.81579;0.82237;0.82895;0.83553;0.84211;0.84868;0.85526;0.86184;0.86842;0.87500;0.88158;0.88816;0.89474;0.90132;0.90789;0.91447;0.92105;0.92763;0.93421;0.94079;0.94737;0.95395;0.96053;0.96711;0.97368;0.98026;0.98684;0.99342;1.00000">
+  <animateMotion dur="26.43s" repeatCount="indefinite" calcMode="linear" keyPoints="0.00000;0.00662;0.01325;0.01987;0.02649;0.03311;0.03974;0.04636;0.05298;0.05960;0.06623;0.07285;0.07947;0.08609;0.09272;0.09934;0.10596;0.11258;0.11921;0.12583;0.13245;0.13907;0.14570;0.15232;0.15894;0.16556;0.17219;0.17881;0.18543;0.19205;0.19868;0.20530;0.21192;0.21854;0.22517;0.23179;0.23841;0.24503;0.25166;0.25828;0.26490;0.27152;0.27815;0.28477;0.29139;0.29801;0.30464;0.31126;0.31788;0.32450;0.33113;0.33775;0.34437;0.35099;0.35762;0.36424;0.37086;0.37748;0.38411;0.39073;0.39735;0.40397;0.41060;0.41722;0.42384;0.43046;0.43709;0.44371;0.45033;0.45695;0.46358;0.47020;0.47682;0.48344;0.49007;0.49669;0.50331;0.50993;0.51656;0.52318;0.52980;0.53642;0.54305;0.54967;0.55629;0.56291;0.56954;0.57616;0.58278;0.58940;0.59603;0.60265;0.60927;0.61589;0.62252;0.62914;0.63576;0.64238;0.64901;0.65563;0.66225;0.66887;0.67550;0.68212;0.68874;0.69536;0.70199;0.70861;0.71523;0.72185;0.72848;0.73510;0.74172;0.74834;0.75497;0.76159;0.76821;0.77483;0.78146;0.78808;0.79470;0.80132;0.80795;0.81457;0.82119;0.82781;0.83444;0.84106;0.84768;0.85430;0.86093;0.86755;0.87417;0.88079;0.88742;0.89404;0.90066;0.90728;0.91391;0.92053;0.92715;0.93377;0.94040;0.94702;0.95364;0.96026;0.96689;0.97351;0.98013;0.98675;0.99338;1.00000" keyTimes="0.00000;0.00662;0.01325;0.01987;0.02649;0.03311;0.03974;0.04636;0.05298;0.05960;0.06623;0.07285;0.07947;0.08609;0.09272;0.09934;0.10596;0.11258;0.11921;0.12583;0.13245;0.13907;0.14570;0.15232;0.15894;0.16556;0.17219;0.17881;0.18543;0.19205;0.19868;0.20530;0.21192;0.21854;0.22517;0.23179;0.23841;0.24503;0.25166;0.25828;0.26490;0.27152;0.27815;0.28477;0.29139;0.29801;0.30464;0.31126;0.31788;0.32450;0.33113;0.33775;0.34437;0.35099;0.35762;0.36424;0.37086;0.37748;0.38411;0.39073;0.39735;0.40397;0.41060;0.41722;0.42384;0.43046;0.43709;0.44371;0.45033;0.45695;0.46358;0.47020;0.47682;0.48344;0.49007;0.49669;0.50331;0.50993;0.51656;0.52318;0.52980;0.53642;0.54305;0.54967;0.55629;0.56291;0.56954;0.57616;0.58278;0.58940;0.59603;0.60265;0.60927;0.61589;0.62252;0.62914;0.63576;0.64238;0.64901;0.65563;0.66225;0.66887;0.67550;0.68212;0.68874;0.69536;0.70199;0.70861;0.71523;0.72185;0.72848;0.73510;0.74172;0.74834;0.75497;0.76159;0.76821;0.77483;0.78146;0.78808;0.79470;0.80132;0.80795;0.81457;0.82119;0.82781;0.83444;0.84106;0.84768;0.85430;0.86093;0.86755;0.87417;0.88079;0.88742;0.89404;0.90066;0.90728;0.91391;0.92053;0.92715;0.93377;0.94040;0.94702;0.95364;0.96026;0.96689;0.97351;0.98013;0.98675;0.99338;1.00000">
     <mpath href="#mplt"/>
   </animateMotion>
 </g>
